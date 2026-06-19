@@ -10,6 +10,28 @@ const ME = "<strong>Joséphine Raugel</strong>";
 const papers = [
   {
     chip: "2026 · Preprint",
+    title:
+      "Misalignment Between Backpropagation and the Hierarchy of Brain Responses to Images",
+    authorsHtml:
+      `${ME}, Maximilian Seitzer, Marc Szafraniec, Huy V. Vo, Jérémy Rapin, ` +
+      `Patrick Labatut, Piotr Bojanowski, Valentin Wyart, Jean-Rémi King`,
+    venue: "arXiv:2605.28693 · 2026",
+    summary:
+      "Backpropagation is the core learning mechanism of deep networks, but whether the brain implements anything like it remains debated. Using fMRI and MEG recordings of humans viewing natural images, we extend standard encoding analyses from forward activations to backpropagated gradients. Across DINOv3 and eight other vision models, gradients reliably predict cortical activity in higher-level visual areas at later latencies — yet their spatial and temporal organisation diverges from a biologically plausible backpropagation. Brains and deep networks may share representations, but likely learn them through fundamentally different mechanisms.",
+    links: [
+      {
+        label: "Paper",
+        href: "https://arxiv.org/abs/2605.28693",
+      },
+    ],
+    media: {
+      type: "image" as const,
+      src: "/media/papers/backprop-misalignment.gif",
+      alt: "Forward activations vs. backpropagated gradients across the visual hierarchy",
+    },
+  },
+  {
+    chip: "2026 · Preprint",
     title: "Neuralset: a high-performing Python package for Neuro-AI",
     authorsHtml:
       `Jean-Rémi King, Corentin Bel, Linnea Evanson, Julien Gadonneix, ` +
