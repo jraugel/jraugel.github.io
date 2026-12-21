@@ -26,6 +26,8 @@ https://x.com/...`).
 | `public/media/papers/brain-inspired-ai-animation.mp4` | Brain-informed pruning animation. |
 | `public/media/papers/brain-perception-decoder-demo.mp4` | Full Brain Perception Decoder demo with audio and playback controls. |
 | `public/media/papers/brain-perception-decoder-poster.jpg` | Frame from the decoder demo, shown before playback. |
+| `public/media/papers/universal-brain-model-launch.mp4` | Official video from the [Universal Brain Model launch post](https://www.linkedin.com/posts/jean-r%C3%A9mi-king-690388247_were-very-happy-to-release-universal-brain-activity-7536389513720479744-L7Qt). |
+| `public/media/papers/universal-brain-model-poster.jpg` | Frame from the Universal Brain Model launch video. |
 | `public/media/papers/neuralset.mp4` | https://x.com/JeanRemiKing/status/1996131891129246038 |
 | `public/media/papers/tribev2.mp4` | https://x.com/JeanRemiKing/status/2046564223417811217 |
 | `public/media/papers/dinov3-brain.mp4` | https://x.com/JeanRemiKing/status/1962453435199983982 |
