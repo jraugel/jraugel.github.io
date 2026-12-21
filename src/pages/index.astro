@@ -6,8 +6,37 @@ import PaperCard from "../components/PaperCard.astro";
 // Bold the user's own name.
 const ME = "<strong>Joséphine Raugel</strong>";
 
-// ── Papers, most-recent first ───────────────────────────────────────────
+// ── Papers, featured first ──────────────────────────────────────────────
 const papers = [
+  {
+    chip: "2026 · Preprint",
+    title: "Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI",
+    authorsHtml:
+      `Marlène Careil, ${ME}, Hubert Banville, Simon Dahan, Stéphane d'Ascoli, ` +
+      `Julien Gadonneix, Shubh Khanna, Jarod Lévy, Jérémy Rapin, Elisa Cascardi, ` +
+      `Valentin Wyart, Yohann Benchetrit, Jean-Rémi King`,
+    venue: "FAIR · Meta AI · 2026",
+    summary:
+      "Brain Perception Decoder reconstructs video, sound, and language from up to 30 seconds of fMRI recorded while people watched films. The reconstructions often capture the gist of a scene, even when individual pixels, sounds, or words differ.",
+    links: [
+      {
+        label: "Paper",
+        href: "https://raw.githubusercontent.com/facebookresearch/brain-perception-decoder/main/paper/brain_perception_decoder.pdf",
+      },
+      {
+        label: "Interactive demo",
+        href: "https://aidemos.atmeta.com/brain-perception-decoder",
+      },
+    ],
+    media: {
+      type: "video" as const,
+      src: "/media/papers/brain-perception-decoder-demo.mp4",
+      poster: "/media/papers/brain-perception-decoder-poster.jpg",
+      alt: "Brain Perception Decoder demonstration video",
+      controls: true,
+      autoplay: true,
+    },
+  },
   {
     chip: "ICLR 2027",
     title: "Backpropagation Misaligns with the Hierarchy of Brain Responses to Images",
@@ -38,34 +67,6 @@ const papers = [
       type: "video" as const,
       src: "/media/papers/brain-inspired-ai-animation.mp4",
       alt: "Animation illustrating how brain responses guide the pruning of a vision transformer",
-    },
-  },
-  {
-    chip: "2026 · Preprint",
-    title: "Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI",
-    authorsHtml:
-      `Marlène Careil, ${ME}, Hubert Banville, Simon Dahan, Stéphane d'Ascoli, ` +
-      `Julien Gadonneix, Shubh Khanna, Jarod Lévy, Jérémy Rapin, Elisa Cascardi, ` +
-      `Valentin Wyart, Yohann Benchetrit, Jean-Rémi King`,
-    venue: "FAIR · Meta AI · 2026",
-    summary:
-      "Brain Perception Decoder reconstructs video, sound, and language from up to 30 seconds of fMRI recorded while people watched films. The reconstructions often capture the gist of a scene, even when individual pixels, sounds, or words differ.",
-    links: [
-      {
-        label: "Paper",
-        href: "https://raw.githubusercontent.com/facebookresearch/brain-perception-decoder/main/paper/brain_perception_decoder.pdf",
-      },
-      {
-        label: "Interactive demo",
-        href: "https://aidemos.atmeta.com/brain-perception-decoder",
-      },
-    ],
-    media: {
-      type: "video" as const,
-      src: "/media/papers/brain-perception-decoder-demo.mp4",
-      poster: "/media/papers/brain-perception-decoder-poster.jpg",
-      alt: "Brain Perception Decoder demonstration video",
-      controls: true,
     },
   },
   {

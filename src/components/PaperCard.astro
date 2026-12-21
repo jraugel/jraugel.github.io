@@ -28,6 +28,7 @@ interface Props {
     src?: string;
     poster?: string;
     controls?: boolean;
+    autoplay?: boolean;
     alt?: string;
     videoHref?: string; // for thumb-video: where the modal plays from
     note?: string;
@@ -43,6 +44,7 @@ const {
   links = [],
   media,
 } = Astro.props;
+const autoplayVideo = media?.autoplay ?? !media?.controls;
 ---
 
 <article class="pub-row">
@@ -54,11 +56,11 @@ const {
           poster={media.poster}
           aria-label={media.alt ?? title}
           controls={media.controls}
-          autoplay={!media.controls}
+          autoplay={autoplayVideo}
           loop={!media.controls}
-          muted={!media.controls}
+          muted={autoplayVideo}
           playsinline
-          preload={media.controls ? "none" : undefined}
+          preload={autoplayVideo ? undefined : "none"}
           data-fallback={media.note ?? "Video not found — see ASSETS.md"}
         />
       )
