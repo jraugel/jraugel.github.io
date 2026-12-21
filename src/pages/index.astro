@@ -3,9 +3,11 @@ import Layout from "../layouts/Layout.astro";
 import Sidebar from "../components/Sidebar.astro";
 import PaperCard from "../components/PaperCard.astro";
 
-// Bold the user's own name.
-const ME = "<strong>Joséphine Raugel</strong>";
+// Bold the user's own name, including the star when present.
+const ME_NAME = "Joséphine Raugel";
 const EQUAL = "<sup>*</sup>";
+const ME = `<strong>${ME_NAME}</strong>`;
+const ME_EQUAL = `<strong>${ME_NAME}${EQUAL}</strong>`;
 
 // ── Papers, featured first ──────────────────────────────────────────────
 const papers = [
@@ -13,7 +15,7 @@ const papers = [
     chip: "2026 · Preprint",
     title: "Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI",
     authorsHtml:
-      `Marlène Careil${EQUAL}, ${ME}${EQUAL}, Hubert Banville, Simon Dahan, Stéphane d'Ascoli, ` +
+      `Marlène Careil${EQUAL}, ${ME_EQUAL}, Hubert Banville, Simon Dahan, Stéphane d'Ascoli, ` +
       `Julien Gadonneix, Shubh Khanna, Jarod Lévy, Jérémy Rapin, Elisa Cascardi, ` +
       `Valentin Wyart, Yohann Benchetrit, Jean-Rémi King`,
     venue: "FAIR · Meta AI · 2026",
@@ -93,7 +95,7 @@ const papers = [
     chip: "ICLR 2027",
     title: "Brain-Informed Pruning: The Brain Knows Which Layers to Prune",
     authorsHtml:
-      `Sanae Lotfi${EQUAL}, Tao Jiang${EQUAL}, Eshika Saxena${EQUAL}, ${ME}${EQUAL}, ` +
+      `Sanae Lotfi${EQUAL}, Tao Jiang${EQUAL}, Eshika Saxena${EQUAL}, ${ME_EQUAL}, ` +
       `Elisa Cascardi, Andrey Gromov, Jean-Rémi King, Adina Williams, Kristin Lauter`,
     venue: "International Conference on Learning Representations · 2027",
     summary:
@@ -111,9 +113,9 @@ const papers = [
     chip: "2026 · Preprint",
     title: "Neuralset: a high-performing Python package for Neuro-AI",
     authorsHtml:
-      `Jean-Rémi King, Corentin Bel${EQUAL}, Linnea Evanson${EQUAL}, Julien Gadonneix${EQUAL}, ` +
-      `Sophia Houhamdi${EQUAL}, Jarod Lévy${EQUAL}, ${ME}${EQUAL}, Andrea Santos Revilla${EQUAL}, ` +
-      `Mingfang Zhang${EQUAL}, Julie Bonnaire, Charlotte Caucheteux, ` +
+      `Jean-Rémi King, Corentin Bel, Linnea Evanson, Julien Gadonneix, ` +
+      `Sophia Houhamdi, Jarod Lévy, ${ME}, Andrea Santos Revilla, ` +
+      `Mingfang Zhang, Julie Bonnaire, Charlotte Caucheteux, ` +
       `Alexandre Défossez, Théo Desbordes, Pablo Diego-Simón, Shubh Khanna, ` +
       `Juliette Millet, Pierre Orhan, Saarang Panchavati, Antoine Ratouchniak, ` +
       `Alexis Thual, Teon L. Brooks, Katelyn Begany, Yohann Benchetrit, ` +
