@@ -317,6 +317,9 @@ main.main {
   background: var(--bg-soft);
   display: block;
 }
+.pub-illustration video[controls] {
+  object-fit: contain;
+}
 /* clickable thumbnails (for talks) */
 .pub-illustration .thumb-btn {
   position: relative;

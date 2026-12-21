@@ -19,8 +19,13 @@ For each paper, save one short video or gif (looping, muted, ≤ 20 s,
 the tweet, right-click the video → "Save video" (or use `yt-dlp
 https://x.com/...`).
 
-| Target path | Tweet source |
+| Target path | Source or description |
 |---|---|
+| `public/media/papers/backprop-misalignment.mp4` | Corrected backprop animation, used in the card. |
+| `public/media/papers/backprop-misalignment.gif` | GIF version of the corrected animation. |
+| `public/media/papers/brain-inspired-ai-animation.mp4` | Brain-informed pruning animation. |
+| `public/media/papers/brain-perception-decoder-demo.mp4` | Full Brain Perception Decoder demo with audio and playback controls. |
+| `public/media/papers/brain-perception-decoder-poster.jpg` | Frame from the decoder demo, shown before playback. |
 | `public/media/papers/neuralset.mp4` | https://x.com/JeanRemiKing/status/1996131891129246038 |
 | `public/media/papers/tribev2.mp4` | https://x.com/JeanRemiKing/status/2046564223417811217 |
 | `public/media/papers/dinov3-brain.mp4` | https://x.com/JeanRemiKing/status/1962453435199983982 |

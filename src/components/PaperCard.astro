@@ -2,8 +2,8 @@
 // Card for a paper OR a talk.
 //
 // Media types:
-//   "video"       — autoplay looping MP4/GIF-as-MP4 (for papers)
-//   "image"       — a still image (for papers)
+//   "video"       — looping animation, or inline playback with controls
+//   "image"       — an image or GIF (for papers)
 //   "thumb-video" — a clickable image that opens a modal with the real video
 //                   (for talks — YouTube, frame.io, etc.)
 //   "placeholder" — grey dashed box with a note
@@ -27,6 +27,7 @@ interface Props {
     type: "video" | "image" | "thumb-video" | "placeholder";
     src?: string;
     poster?: string;
+    controls?: boolean;
     alt?: string;
     videoHref?: string; // for thumb-video: where the modal plays from
     note?: string;
@@ -51,10 +52,13 @@ const {
         <video
           src={media.src}
           poster={media.poster}
-          autoplay
-          loop
-          muted
+          aria-label={media.alt ?? title}
+          controls={media.controls}
+          autoplay={!media.controls}
+          loop={!media.controls}
+          muted={!media.controls}
           playsinline
+          preload={media.controls ? "none" : undefined}
           data-fallback={media.note ?? "Video not found — see ASSETS.md"}
         />
       )

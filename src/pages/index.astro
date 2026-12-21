@@ -9,25 +9,63 @@ const ME = "<strong>Joséphine Raugel</strong>";
 // ── Papers, most-recent first ───────────────────────────────────────────
 const papers = [
   {
-    chip: "2026 · Preprint",
-    title:
-      "Misalignment Between Backpropagation and the Hierarchy of Brain Responses to Images",
+    chip: "ICLR 2027",
+    title: "Backpropagation Misaligns with the Hierarchy of Brain Responses to Images",
     authorsHtml:
       `${ME}, Maximilian Seitzer, Marc Szafraniec, Huy V. Vo, Jérémy Rapin, ` +
       `Patrick Labatut, Piotr Bojanowski, Valentin Wyart, Jean-Rémi King`,
-    venue: "arXiv:2605.28693 · 2026",
+    venue: "International Conference on Learning Representations · 2027",
     summary:
       "Backpropagation is the core learning mechanism of deep networks, but whether the brain implements anything like it remains debated. Using fMRI and MEG recordings of humans viewing natural images, we extend standard encoding analyses from forward activations to backpropagated gradients. Across DINOv3 and eight other vision models, gradients reliably predict cortical activity in higher-level visual areas at later latencies — yet their spatial and temporal organisation diverges from a biologically plausible backpropagation. Brains and deep networks may share representations, but likely learn them through fundamentally different mechanisms.",
     links: [
+      { label: "Paper", href: "https://openreview.net/forum?id=zW1rC1dm94" },
+      { label: "arXiv", href: "https://arxiv.org/abs/2605.28693" },
+      { label: "GIF", href: "/media/papers/backprop-misalignment.gif" },
+    ],
+    media: {
+      type: "video" as const,
+      src: "/media/papers/backprop-misalignment.mp4",
+      alt: "Forward activations vs. backpropagated gradients across the visual hierarchy",
+    },
+  },
+  {
+    chip: "ICLR 2027",
+    title: "Brain-Informed Pruning: The Brain Knows Which Layers to Prune",
+    venue: "International Conference on Learning Representations · 2027",
+    summary:
+      "Can brain measurements tell us which parts of an AI model to remove? We use changes in how well successive blocks of a vision transformer predict human fMRI responses to guide pruning.",
+    media: {
+      type: "video" as const,
+      src: "/media/papers/brain-inspired-ai-animation.mp4",
+      alt: "Animation illustrating how brain responses guide the pruning of a vision transformer",
+    },
+  },
+  {
+    chip: "2026 · Preprint",
+    title: "Brain Perception Decoder: Reconstructing Long-Form Videos, Sounds and Language from fMRI",
+    authorsHtml:
+      `Marlène Careil, ${ME}, Hubert Banville, Simon Dahan, Stéphane d'Ascoli, ` +
+      `Julien Gadonneix, Shubh Khanna, Jarod Lévy, Jérémy Rapin, Elisa Cascardi, ` +
+      `Valentin Wyart, Yohann Benchetrit, Jean-Rémi King`,
+    venue: "FAIR · Meta AI · 2026",
+    summary:
+      "Brain Perception Decoder reconstructs video, sound, and language from up to 30 seconds of fMRI recorded while people watched films. The reconstructions often capture the gist of a scene, even when individual pixels, sounds, or words differ.",
+    links: [
       {
         label: "Paper",
-        href: "https://arxiv.org/abs/2605.28693",
+        href: "https://raw.githubusercontent.com/facebookresearch/brain-perception-decoder/main/paper/brain_perception_decoder.pdf",
+      },
+      {
+        label: "Interactive demo",
+        href: "https://aidemos.atmeta.com/brain-perception-decoder",
       },
     ],
     media: {
-      type: "image" as const,
-      src: "/media/papers/backprop-misalignment.gif",
-      alt: "Forward activations vs. backpropagated gradients across the visual hierarchy",
+      type: "video" as const,
+      src: "/media/papers/brain-perception-decoder-demo.mp4",
+      poster: "/media/papers/brain-perception-decoder-poster.jpg",
+      alt: "Brain Perception Decoder demonstration video",
+      controls: true,
     },
   },
   {
