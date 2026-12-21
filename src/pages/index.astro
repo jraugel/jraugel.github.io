@@ -65,6 +65,7 @@ const papers = [
       poster: "/media/papers/universal-brain-model-poster.jpg",
       alt: "Universal Brain Model launch video",
       controls: true,
+      autoplay: true,
     },
   },
   {
@@ -77,7 +78,7 @@ const papers = [
     summary:
       "Backpropagation is the core learning mechanism of deep networks, but whether the brain implements anything like it remains debated. Using fMRI and MEG recordings of humans viewing natural images, we extend standard encoding analyses from forward activations to backpropagated gradients. Across DINOv3 and eight other vision models, gradients reliably predict cortical activity in higher-level visual areas at later latencies — yet their spatial and temporal organisation diverges from a biologically plausible backpropagation. Brains and deep networks may share representations, but likely learn them through fundamentally different mechanisms.",
     links: [
-      { label: "Paper", href: "https://openreview.net/forum?id=zW1rC1dm94" },
+      { label: "Paper", href: "https://openreview.net/pdf?id=zW1rC1dm94" },
       { label: "arXiv", href: "https://arxiv.org/abs/2605.28693" },
       { label: "GIF", href: "/media/papers/backprop-misalignment.gif" },
     ],
@@ -93,6 +94,9 @@ const papers = [
     venue: "International Conference on Learning Representations · 2027",
     summary:
       "Can brain measurements tell us which parts of an AI model to remove? We use changes in how well successive blocks of a vision transformer predict human fMRI responses to guide pruning.",
+    links: [
+      { label: "Paper", href: "https://openreview.net/pdf?id=LX5bsMJNui" },
+    ],
     media: {
       type: "video" as const,
       src: "/media/papers/brain-inspired-ai-animation.mp4",
